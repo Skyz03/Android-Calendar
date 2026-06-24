@@ -1,0 +1,4 @@
+-keep class com.sky.calendarreflect.data.api.models.** { *; }
+-keep class com.sky.calendarreflect.data.local.entities.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

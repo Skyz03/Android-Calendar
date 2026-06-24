@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- googleapis.com is HTTPS — no cleartext exceptions needed -->
+</network-security-config>
